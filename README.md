@@ -50,11 +50,11 @@ print(nathija.introduce_myself())
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nathija-nimantha&theme=tokyo-night&bg_color=0D1117&color=00D9FF&line=00D9FF&point=C9D1D9&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://github-cards-steel.vercel.app/api/activity?username=nathija-nimantha&theme=tokyonight" alt="Contribution Graph"/>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nathija-nimantha&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies"/>
+  <img src="https://github-cards-steel.vercel.app/api/trophies?username=nathija-nimantha&theme=tokyonight" alt="GitHub Trophies"/>
 </div>
 
 <div align="center">
@@ -132,9 +132,7 @@ print(nathija.introduce_myself())
 ## <p>📊 GitHub Performance</p>
 
 <p align="center">
-  <img src="https://github-cards-steel.vercel.app/api/stats?username=nathija-nimantha&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-cards-steel.vercel.app/api/langs?username=nathija-nimantha&theme=tokyonight&count=6" alt="Top Languages" />
-  <img src="https://github-cards-steel.vercel.app/api/streak?username=nathija-nimantha&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-cards-steel.vercel.app/api/overview?username=nathija-nimantha&theme=tokyonight&count=6" alt="GitHub Performance" />
 </p>
 
 ---

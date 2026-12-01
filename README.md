@@ -58,7 +58,7 @@ print(nathija.introduce_myself())
 </div>
 
 <div align="center">
-  <img src="https://github.com/nathija-nimantha/Nathija-Nimantha/blob/output/github-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github-cards-steel.vercel.app/api/snake?username=nathija-nimantha&theme=tokyonight" alt="Snake animation" />
 </div>
 
 </details>

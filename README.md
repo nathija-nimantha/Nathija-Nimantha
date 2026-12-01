@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nathija-nimantha"><img src="https://img.shields.io/badge/LinkedIn-24283b?style=flat-square" alt="LinkedIn" height="24"/></a>
-  <a href="mailto:nathijanimantha10@gmail.com"><img src="https://img.shields.io/badge/Email-24283b?style=flat-square" alt="Email" height="24"/></a>
-  <a href="https://instagram.com/nwooy_to_morrow"><img src="https://img.shields.io/badge/Instagram-24283b?style=flat-square" alt="Instagram" height="24"/></a>
+  <a href="https://linkedin.com/in/nathija-nimantha"><img src="https://github-cards-steel.vercel.app/api/pill?label=LinkedIn&icon=linkedin&theme=tokyonight" alt="LinkedIn"/></a>
+  <a href="mailto:nathijanimantha10@gmail.com"><img src="https://github-cards-steel.vercel.app/api/pill?label=Email&icon=mail&theme=tokyonight" alt="Email"/></a>
+  <a href="https://instagram.com/nwooy_to_morrow"><img src="https://github-cards-steel.vercel.app/api/pill?label=Instagram&icon=instagram&theme=tokyonight" alt="Instagram"/></a>
 </p>
 
 <p align="center">
@@ -111,5 +111,5 @@ If my projects are useful to you, you can support my work:
 <a href="https://ko-fi.com/M4M3ZEEZO"><img src="https://cdn.ko-fi.com/cdn/kofi5.png?v=3" height="40" alt="Support me on Ko-fi"/></a>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=nathija-nimantha&label=Profile%20views&color=24283b&style=flat-square" alt="Profile views"/>
+  <img src="https://github-cards-steel.vercel.app/api/views?username=nathija-nimantha&theme=tokyonight" alt="Profile views"/>
 </p>

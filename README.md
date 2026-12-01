@@ -2,7 +2,6 @@
 
 <p align="center">
   Full-stack developer building web and mobile apps with React, Next.js and Flutter.<br>
-  Open to work · Remote · Freelance
 </p>
 
 <p align="center">

@@ -26,7 +26,7 @@ I'm a full-stack developer who cares about clean code, mobile apps and solving r
   <tr>
     <td>
       <a href="https://github.com/nathija-nimantha/my-portfolio-v2">
-        <img src="https://github-cards-steel.vercel.app/api/pin?username=nathija-nimantha&repo=my-portfolio-v2&theme=tokyonight" width="420" alt="Portfolio V2"/>
+        <img src="https://github-cards-steel.vercel.app/api/pin?username=nathija-nimantha&repo=edgefall&theme=tokyonight" width="420" alt="Portfolio V2"/>
       </a>
     </td>
     <td>

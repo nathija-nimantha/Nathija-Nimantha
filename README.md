@@ -43,7 +43,7 @@ I'm a full-stack developer who cares about clean code, mobile apps and solving r
     </td>
     <td>
       <a href="https://github.com/nathija-nimantha/SkyScope-Weather-Intelligence">
-        <img src="https://github-cards-steel.vercel.app/api/pin?username=nathija-nimantha&repo=SkyScope-Weather-Intelligence&theme=dark&style=terminal" width="420" alt="SkyScope - Weather Intelligence"/>
+        <img src="https://github-cards-steel.vercel.app/api/pin?username=nathija-nimantha&repo=skyscope-weather&theme=dark&style=terminal" width="420" alt="SkyScope - Weather Intelligence"/>
       </a>
     </td>
   </tr>
